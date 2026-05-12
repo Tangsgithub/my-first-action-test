@@ -1,0 +1,14 @@
+name: 你的第一个自动机器人 # 这份说明书的名字，你可以随便起
+
+on: [push] # 触发条件：只要有人往仓库里推（push）代码，机器人就开始干活
+
+jobs:
+  say_hello_job: # 任务的名字，也是随便起
+    runs-on: ubuntu-latest # 告诉 GitHub：给我的机器人配一台最新的 Ubuntu 电脑来干活
+
+    steps: # 机器人需要执行的具体步骤，一步一步来
+      - name: 第一步：打印问候语
+        run: echo "Hello, World! 主人，我是你的 GitHub 机器人，我开始工作了！"
+
+      - name: 第二步：告诉你现在的时间
+        run: date
